@@ -1,6 +1,6 @@
 # Ex.No: 6  Implementation of Jumping  behaviour- Unity
-### DATE:                                                                            
-### REGISTER NUMBER : 
+### DATE: 02/11/2026                                                                           
+### REGISTER NUMBER : 212225220084
 ### AIM: 
 To write a program to simulate the process of jumping in Unity.
 ### Algorithm:
@@ -49,13 +49,11 @@ public class PlayerJump : MonoBehaviour
 ```
 ### Output:
 
+Initial Position:
+<img width="1907" height="935" alt="691835691-d28a9d03-c28b-4a56-823c-2b86619efd1c" src="https://github.com/user-attachments/assets/5fd1f0b8-124b-4ca8-9e60-981a9ffe15a2" />
 
-
-
-
-
-
-
+Final Position: (Upon clicking Space Bar)
+<img width="1919" height="1021" alt="691838259-68784fc9-c765-4413-a4dd-cb6010e128fc" src="https://github.com/user-attachments/assets/f1cac793-fe8a-467a-ab76-c158f39a19f3" />
 
 ### Result:
 Thus the simple jumping behavior was implemented successfully.
